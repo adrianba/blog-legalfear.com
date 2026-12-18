@@ -18,4 +18,10 @@ group :jekyll_plugins do
 end
 
 # Install html proofer
-gem "html-proofer"
+gem "html-proofer", "~> 4.4"
+
+# Standard-library gems no longer bundled by default in Ruby 3.4+
+gem "base64"
+gem "bigdecimal"
+gem "csv"
+gem "logger"
