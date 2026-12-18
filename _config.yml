@@ -109,6 +109,10 @@ include:
   - web.config
 exclude:
   - .gitignore
+  - .dockerignore
+  - Dockerfile
+  - docker
+  - scripts
   - vendor
   - .asset-cache
   - .bundle
